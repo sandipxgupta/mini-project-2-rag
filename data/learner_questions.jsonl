@@ -1,0 +1,3 @@
+{"id":"q3_blue_carbuncle","question":"Who discovered the Blue Carbuncle and where was it found?","expected_source":"03_blue_carbuncle.txt","expected_facts":["Peterson","wife","goose","crop"],"guidance":""}
+{"id":"q4_engineers_thumb","question":"How did Victor Hatherley lose his right thumb?","expected_source":"04_engineers_thumb.txt","expected_facts":["Colonel Stark","meat-cleaver","vine"],"guidance":""}
+{"id":"q5_irene_adler","question":"How did Holmes discover the hiding place of the photograph, and how did Irene Adler outsmart him?","expected_source":"05_scandal_in_bohemia.txt","expected_facts":["smoke rocket","sliding panel","bell-pull","photograph"],"guidance":""}
